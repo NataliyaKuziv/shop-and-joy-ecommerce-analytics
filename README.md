@@ -19,6 +19,8 @@ The order-to-session join can repeat order lines for customers with multiple ses
 
 ## Run the project
 
-Open [Shop_and_Joy_UA.ipynb](Shop_and_Joy_UA.ipynb) in Google Colab. Download `orders.parquet`, `products.csv`, and `sessions.db` from the [course data folder](https://github.com/cpython-projects/da_2603/tree/main/da_2603_final_project). Run the cells in order and upload each file when prompted. The notebook retrieves the exchange rates through the National Bank of Ukraine API.
+1. [Open the notebook in Google Colab](https://colab.research.google.com/github/NataliyaKuziv/shop-and-joy-ecommerce-analytics/blob/main/Shop_and_Joy_UA.ipynb).
+2. The required files (`orders.parquet`, `products.csv`, and `sessions.db`) are available in the [data folder](./data/).
+3. Run the notebook cells in order and upload each file when Colab prompts you. The notebook retrieves the exchange rates through the National Bank of Ukraine API.
 
 **Tools** — Python, pandas, NumPy, SQLite, Requests, Matplotlib, and Seaborn.
