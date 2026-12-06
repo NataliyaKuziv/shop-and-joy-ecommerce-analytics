@@ -161,10 +161,7 @@ The exchange rate increased from approximately 36 to 42 UAH per USD. Average ord
 
 ## Run the Project
 
-1. Open [Shop_and_Joy_UA.ipynb](Shop_and_Joy_UA.ipynb) in Google Colab.
-2. Obtain `orders.parquet`, `products.csv` and `sessions.db` from the [course data folder](https://github.com/cpython-projects/da_2603/tree/main/da_2603_final_project).
-3. Run the notebook cells in order and upload each file when prompted.
-4. Exchange rates are retrieved through the National Bank of Ukraine API.
+Open [Shop_and_Joy_UA.ipynb](Shop_and_Joy_UA.ipynb) in Google Colab. Download `orders.parquet`, `products.csv`, and `sessions.db` from he course data folder](https://github.com/cpython-projects/da_2603/tree/main/da_2603_final_project). Run the cells in order and upload each file when prompted. The notebook retrieves the exchange rates through the National Bank of Ukraine API.
 
 ## Conclusion
 
