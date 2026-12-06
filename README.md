@@ -161,7 +161,19 @@ The exchange rate increased from approximately 36 to 42 UAH per USD. Average ord
 
 ## Run the Project
 
-Open [Shop_and_Joy_UA.ipynb](Shop_and_Joy_UA.ipynb) in Google Colab. Download `orders.parquet`, `products.csv`, and `sessions.db` from he course data folder](https://github.com/cpython-projects/da_2603/tree/main/da_2603_final_project). Run the cells in order and upload each file when prompted. The notebook retrieves the exchange rates through the National Bank of Ukraine API.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NataliyaKuziv/shop-and-joy-ecommerce-analytics/blob/main/Shop_and_Joy_UA.ipynb)
+
+Follow these steps to reproduce the analysis:
+
+1. Open the notebook in Google Colab using the button above.
+2. Download the required datasets from the [data folder](./data):
+   - `orders.parquet`
+   - `products.csv`
+   - `sessions.db`
+3. Run the notebook cells in sequential order.
+4. Upload the datasets when prompted.
+
+The notebook automatically retrieves historical USD/UAH exchange rates through the National Bank of Ukraine API.
 
 ## Conclusion
 
